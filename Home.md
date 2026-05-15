@@ -1,1 +1,5 @@
-Welcome to the adminmode wiki!
+# Wiki Pages
+- [FAQ](FAQ)
+- [Commands](Commands)
+- [Mechanics](Mechanics)
+- [Permissions](Permissions)
